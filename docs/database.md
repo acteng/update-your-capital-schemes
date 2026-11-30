@@ -24,6 +24,18 @@
 
 To download the latest database backup for storing offline:
 
+1. Authenticate with Google Cloud:
+
+   ```bash
+   gcloud auth login
+   ```
+
+1. Unlock your Bitwarden vault:
+
+   ```bash
+   bw unlock
+   ```
+
 1. Download the backup (you will be prompted to input your BitWarden master password):
 
    ```bash
